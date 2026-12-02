@@ -1,0 +1,52 @@
+Package: unisono
+Type: Package
+Title: Uniformity-Based Isotropy Testing for Non-Scalar Objects
+Version: 0.1.0
+Depends: R (>= 4.1.0)
+Authors@R: c(
+    person(
+      given = "Julius",
+      family = "Baumhakel",
+      email = "baumhakel@tugraz.at",
+      comment = c("ORCID = 0009-0006-8999-7303"),
+      role = c("aut", "cre", "cph")
+    ),
+    person(
+      given = "Siegfried",
+      family = "Hörmann",
+      comment = c("ORCID = 0000-0001-5878-2840"),
+      role = "ctb"
+    ),
+    person(
+      given = "Matthias",
+      family = "Neumann",
+      comment = c("ORCID = 0000-0002-5782-6773"),
+      role = "ctb"
+    )
+  )
+Language: en-US
+Description: Hypothesis test for isotropy in random fields observed on regular
+    grids, as proposed by Baumhakel, Hörmann and Neumann (2026)
+    <doi:10.48550/arXiv.2611.14011>. Supports multivariate and abstract (e.g.
+    scalar-, but also function- or object-valued) data. Directional
+    dependencies in localized structures are evaluated via an argmax
+    transformation based on a standard or user-defined objective function,
+    with efficient 'C++' implementations. Includes diagnostic visualizations.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports: cli, CompQuadForm, dplyr, ggplot2, ggrepel, mvtnorm, purrr,
+        Rcpp, rlang, tibble, tidyr
+LinkingTo: Rcpp
+Suggests: geoR, rmarkdown, sp, testthat (>= 3.0.0), withr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
+URL: https://github.com/baumhakel/unisono
+BugReports: https://github.com/baumhakel/unisono/issues
+NeedsCompilation: yes
+Packaged: 2026-11-11 15:16:31 UTC; baujuc12
+Author: Julius Baumhakel [aut, cre, cph] (ORCID = 0009-0006-8999-7303),
+  Siegfried Hörmann [ctb] (ORCID = 0000-0001-5878-2840),
+  Matthias Neumann [ctb] (ORCID = 0000-0002-5782-6773)
+Maintainer: Julius Baumhakel <baumhakel@tugraz.at>
+Repository: CRAN
+Date/Publication: 2026-12-02 12:40:02 UTC
